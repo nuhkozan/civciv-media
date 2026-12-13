@@ -1,0 +1,27 @@
+import subprocess
+from PIL import Image, ImageDraw, ImageFont
+F="/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
+U="/mnt/user-data/uploads/"
+SRC={"b2":U+"09f67408-58530.mp4","b3":U+"68455be7-58531.mp4","b5":U+"a8c65d53-58533.mp4"}
+def overlay(head,sub,out):
+    im=Image.new("RGBA",(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
+    def pill(txt,y,size,fill,fg):
+        f=ImageFont.truetype(F,size)
+        while d.textlength(txt,font=f)>940: size-=2; f=ImageFont.truetype(F,size)
+        w=d.textlength(txt,font=f)
+        d.rounded_rectangle([540-w/2-40,y,540+w/2+40,y+size+60],radius=50,fill=fill)
+        d.text((540,y+(size+60)/2),txt,font=f,fill=fg,anchor="mm")
+    pill(head,230,80,(255,140,30,255),(255,255,255,255))
+    pill(sub,1330,52,(255,253,245,255),(70,38,15,255))
+    pill("Google Play'de ara: Civciv İngilizce",1560,44,(70,38,15,255),(255,230,120,255))
+    im.save(out)
+def clip(src,start,dur,head,sub,out):
+    overlay(head,sub,"ov_tmp.png")
+    subprocess.run(["ffmpeg","-loglevel","error","-y","-ss",str(start),"-t",str(dur),"-i",SRC[src],"-i","ov_tmp.png","-filter_complex",
+     "[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:5[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[v];[v][1:v]overlay=0:0,format=yuv420p[o]",
+     "-map","[o]","-map","0:a?","-c:v","libx264","-preset","veryfast","-crf","23","-c:a","aac","-b:a","128k","-movflags","+faststart",out],check=True)
+SUB="Çocuğunuzla birlikte söyleyin!"
+CLIPS=[("b2",4,"Duck = Ördek","k01_duck.mp4"),("b3",4,"Ball = Top","k02_ball.mp4"),("b5",4,"Apple = Elma","k03_apple.mp4"),
+("b2",27.5,"Cat = Kedi","k04_cat.mp4"),("b3",28,"Teddy Bear = Oyuncak ayı","k05_teddy.mp4"),("b5",28.5,"Banana = Muz","k06_banana.mp4"),("b2",52.5,"Dog = Köpek","k07_dog.mp4")]
+if __name__=="__main__":
+    for s,t,h,o in CLIPS: clip(s,t,18,h,SUB,o)
