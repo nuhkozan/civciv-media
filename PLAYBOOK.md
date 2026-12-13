@@ -1,0 +1,31 @@
+# Civciv İngilizce sosyal medya otomasyonu: çalışma kılavuzu
+Sahibi: Nuh (Istanbul, Europe/Istanbul). Nuh tüm yetkiyi verdi: onay sormadan üret ve zamanla. Dil: Türkçe. Hedef kitle: 5-9 yaş çocukların EBEVEYNLERİ.
+Uygulama: Civciv İngilizce (com.civcivingilizce.app), reklamsız, ebeveyn kontrollü, 5-9 yaş. Link: https://play.google.com/store/apps/details?id=com.civcivingilizce.app
+Yasaklar: "ilk 5 bölüm ücretsiz" gibi yayınlanmamış iddia yazma; gerçek çocuk fotoğrafı, sahte yorum/indirim kodu yok; rakip tasarım/slogan kopyalama; yapay zekâ işaretini (isAiGenerated true) ve YouTube'da madeForKids true'yu koru.
+
+## Buffer (org 6b15a97f0d493e34efb3a9f4, "My organization", saat dilimi Europe/Istanbul +03:00)
+Kanallar: Instagram 6b1ef2ddce80d47a49a20e4d | YouTube 6b15afb35ead0a865d36b232 | TikTok 6b15aa9e5ead0a865d363777
+Ücretsiz plan: kanal başına en fazla 10 zamanlanmış paylaşım. Önce list_posts ile bekleyenleri say, sadece kalan kadar ekle.
+Medya akışı: dosyayı bu depoya (nuhkozan/civciv-media) commit+push et, sonra upload_asset(url=https://raw.githubusercontent.com/nuhkozan/civciv-media/main/<yol>) ile Buffer'a yükle, dönen id'yi create_post assets'e ver (aynı id birden çok kanalda kullanılabildi). Taslağı yayına almak: edit_post mode+saveToDraft:false. create_post mode customScheduled + dueAt (+03:00).
+Instagram: foto için metadata.instagram {type:"post", shouldShareToFeed:true}; video için {type:"reel", shouldShareToFeed:true, isAiGenerated:true}. Açıklamalarda link tıklanmaz, "link profilde" yaz (profil linki Play Store). Her gönderide 5 etiket: #çocukingilizce #okulöncesi + konuya özel 2 + #civcivingilizce.
+YouTube Shorts: {type:"short", title (<=100, sonu #Shorts), categoryId:"27", madeForKids:true, isAiGenerated:true, privacy:"public"}. Normal video: type "regularVideo". TikTok: {title, isAiGenerated:true, isBrandOrganic:true}.
+
+## Günlük program (her gün)
+- 12:00 YouTube Short, 13:00 Instagram Reel, 18:00 TikTok (aynı 18 sn'lik klip)
+- 20:30 Instagram fotoğraf gönderisi (1080x1350, Pillow ile üret; şablon: cream-sarı degrade, koyu kahve başlık, turuncu hap, 3 kartlı liste veya kelime kartı, sağ altta civciv maskotu, altta koyu "Google Play'de ara: Civciv İngilizce" şeridi). Konu çeşitliliği: Günün kelimesi, mini sınav, ebeveyn ipuçları, evde oyun fikirleri, uygulama özellikleri (reklamsız, ebeveyn kontrolü).
+- YouTube tam bölümler 19:00 (14 Ara Bölüm 3, 16 Ara Bölüm 5 zamanlı). Bölüm 4 (Merhaba De!) dosyası eksik (57 sn); gelirse 15 Ara 19:00 civarı.
+
+## Klip üretimi
+Depoda videos/bolum-01-merhaba.mp4, bolum-02-hayvanlar.mp4, bolum-03-oyuncaklar.mp4, bolum-05-yiyecekler.mp4. shorts/build_clips.py: clip(src,start,dur,head,sub,out) dikey 1080x1920, bulanık arka plan + üstte turuncu "Kelime = Türkçesi" hapı + altta Play şeridi. src anahtarları b1,b2,b3,b5. ffmpeg ve Poppins-Bold gerekir.
+Her kelime kartı ~25 sn; bölüm 2/3/5 kelime başlangıçları (sn): w1≈4, w2 27.5, w3 53, w4 78, w5 103.5, w6 129.5, w7 155, w8 180.5, w9 205.5, w10 230.5. Klip: başlangıçtan 18 sn.
+Bölüm 2 kelimeleri sırayla: Duck-Ördek, Cat-Kedi, Dog-Köpek, Cow-İnek, Elephant-Fil, Lion-Aslan, Fish-Balık, Bird-Kuş, Frog-Kurbağa, Bear-Ayı.
+Bölüm 3: Ball-Top, Teddy Bear-Oyuncak ayı, Kite-Uçurtma, Balloon-Balon, Blocks-Bloklar, Puzzle-Yapboz, Drum-Davul, Robot-Robot, Yo-yo-Yo-yo, Doll-Bebek.
+Bölüm 5: Apple-Elma, Banana-Muz, Bread-Ekmek, Milk-Süt, Egg-Yumurta, Cheese-Peynir, Cake-Pasta, Ice Cream-Dondurma, Orange-Portakal, Watermelon-Karpuz.
+Bölüm 1 (yeni video, kelime zamanlarını kendin çıkar): Hello, Hi, Goodbye, Please, Thank you, Yes, No, I, He, She, It.
+Zaten kullanılanlar (14-20 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana, Dog. Tekrar etme; sıradaki 7 kelimeyi seç. Her klip için doğrulama: 2 kare çıkarıp kelimenin doğru olduğuna bak.
+
+## Haftalık görev (cumartesi sabahı)
+1. Buffer kuyruklarını (list_posts) ve geçen haftanın sonuçlarını kontrol et (get_aggregated_post_metrics varsa ilk 7 günün en iyi etiket/format bilgisini notla).
+2. Sonraki 7 gün için günlük programı doldur (kanal başına 10 sınırına dikkat).
+3. Bu dosyayı güncelle (kullanılan kelimeler), commit+push.
+4. Google Sheets "Proje Durumu" (ID 1YKJqJgyPmYklOTB59miw3b0PFw_U26GjilcxzQbTQI4, sekme Durum) satır 6 "Reklam Ajansı" H sütununa kısa bir not ekle (önce oku, mevcut metni aynen koru).

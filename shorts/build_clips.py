@@ -1,8 +1,9 @@
 import subprocess
 from PIL import Image, ImageDraw, ImageFont
 F="/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
-U="/mnt/user-data/uploads/"
-SRC={"b2":U+"09f67408-58530.mp4","b3":U+"68455be7-58531.mp4","b5":U+"a8c65d53-58533.mp4"}
+import os
+U=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","videos")+"/"
+SRC={"b2":U+"bolum-02-hayvanlar.mp4","b3":U+"bolum-03-oyuncaklar.mp4","b5":U+"bolum-05-yiyecekler.mp4","b1":U+"bolum-01-merhaba.mp4"}
 def overlay(head,sub,out):
     im=Image.new("RGBA",(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
     def pill(txt,y,size,fill,fg):
