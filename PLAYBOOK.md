@@ -29,3 +29,6 @@ Zaten kullanılanlar (14-20 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana
 2. Sonraki 7 gün için günlük programı doldur (kanal başına 10 sınırına dikkat).
 3. Bu dosyayı güncelle (kullanılan kelimeler), commit+push.
 4. Google Sheets "Proje Durumu" (ID 1YKJqJgyPmYklOTB59miw3b0PFw_U26GjilcxzQbTQI4, sekme Durum) satır 6 "Reklam Ajansı" H sütununa kısa bir not ekle (önce oku, mevcut metni aynen koru).
+
+## YouTube günlük limit kuralı (14 Ara 2026'da öğrenildi)
+YouTube kanalı yeni olduğu için günde birden fazla yükleme "The daily posting limit for this channel has been reached" hatasıyla başarısız oldu (13 Ara'da 4-5 video yüklenmişti). KURAL: YouTube'a günde EN FAZLA 1 yükleme zamanla (Short veya tam bölüm). Bölüm gününde o gün Short koyma. Haftalık görevde YouTube için kalan günlere tek tek dağıt; hata veren (status error) paylaşımı edit_post (mode customScheduled, dueAt, saveToDraft:false) ile başka güne taşı. Instagram ve TikTok'ta bu sorun yok.
