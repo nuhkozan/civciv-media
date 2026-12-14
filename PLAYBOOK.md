@@ -32,3 +32,14 @@ Zaten kullanılanlar (14-20 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana
 
 ## YouTube günlük limit kuralı (14 Ara 2026'da öğrenildi)
 YouTube kanalı yeni olduğu için günde birden fazla yükleme "The daily posting limit for this channel has been reached" hatasıyla başarısız oldu (13 Ara'da 4-5 video yüklenmişti). KURAL: YouTube'a günde EN FAZLA 1 yükleme zamanla (Short veya tam bölüm). Bölüm gününde o gün Short koyma. Haftalık görevde YouTube için kalan günlere tek tek dağıt; hata veren (status error) paylaşımı edit_post (mode customScheduled, dueAt, saveToDraft:false) ile başka güne taşı. Instagram ve TikTok'ta bu sorun yok.
+
+## LİMİTLER VE ÜCRETSİZ KALMA KURALLARI (Nuh: "reddolmasın, ücret çıkmasın")
+Bu bölüm diğer tüm kurallardan önceliklidir.
+Buffer ücretsiz plan: 3 kanal, kanal başına en fazla 10 zamanlanmış paylaşım. ÜCRETLİ PLANA/EK KANALA ASLA GEÇME, yükseltme isteyen adımda dur. Güvenli hedef: kanal başına en fazla 8 bekleyen paylaşım (2 boşluk payı).
+Günlük tempo (aşma):
+- YouTube: günde EN FAZLA 1 yükleme (Short veya tam bölüm; bölüm gününde Short yok). Yeni kanalda fazlası "daily posting limit" hatası veriyor.
+- Instagram: günde 1 Reel + 1 fotoğraf (Reel 13:00, foto 20:30). Kuyruk 8'i geçecekse önce Reel'i kıs.
+- TikTok: günde 1 video (18:00).
+- Aynı klip üç kanalda aynı gün kullanılabilir; aynı videoyu bir kanalda tekrar paylaşma.
+Görev sıklığı: haftada 2 kez (çarşamba ve cumartesi 10:43). Her seferinde kuyruğu 8'e kadar doldur, önde en az 4 günlük içerik kalsın.
+Her çalışmada önce status=error paylaşımları kontrol et ve başka güne taşı (edit_post, customScheduled, saveToDraft:false). Ücret/plan/izin isteyen yeni bir hata görürsen zorlama, dur ve Nuh'a bildir.
