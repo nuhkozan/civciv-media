@@ -23,6 +23,11 @@ def clip(src,start,dur,head,sub,out):
      "-map","[o]","-map","0:a?","-c:v","libx264","-preset","veryfast","-crf","23","-c:a","aac","-b:a","128k","-movflags","+faststart",out],check=True)
 SUB="Çocuğunuzla birlikte söyleyin!"
 CLIPS=[("b2",4,"Duck = Ördek","k01_duck.mp4"),("b3",4,"Ball = Top","k02_ball.mp4"),("b5",4,"Apple = Elma","k03_apple.mp4"),
-("b2",27.5,"Cat = Kedi","k04_cat.mp4"),("b3",28,"Teddy Bear = Oyuncak ayı","k05_teddy.mp4"),("b5",28.5,"Banana = Muz","k06_banana.mp4"),("b2",52.5,"Dog = Köpek","k07_dog.mp4")]
+("b2",27.5,"Cat = Kedi","k04_cat.mp4"),("b3",28,"Teddy Bear = Oyuncak ayı","k05_teddy.mp4"),("b5",28.5,"Banana = Muz","k06_banana.mp4"),("b2",52.5,"Dog = Köpek","k07_dog.mp4"),
+("b3",53,"Kite = Uçurtma","k08_kite.mp4"),("b5",53.5,"Bread = Ekmek","k09_bread.mp4"),("b2",77.5,"Cow = İnek","k10_cow.mp4"),
+("b3",78,"Balloon = Balon","k11_balloon.mp4"),("b5",78.5,"Milk = Süt","k12_milk.mp4"),("b2",103,"Elephant = Fil","k13_elephant.mp4"),("b3",103,"Blocks = Bloklar","k14_blocks.mp4")]
 if __name__=="__main__":
-    for s,t,h,o in CLIPS: clip(s,t,18,h,SUB,o)
+    here=os.path.dirname(os.path.abspath(__file__))
+    for s,t,h,o in CLIPS:
+        if not os.path.exists(os.path.join(here,o)): clip(s,t,18,h,SUB,os.path.join(here,o))
+    if os.path.exists("ov_tmp.png"): os.remove("ov_tmp.png")
