@@ -22,7 +22,12 @@ Bölüm 2 kelimeleri sırayla: Duck-Ördek, Cat-Kedi, Dog-Köpek, Cow-İnek, Ele
 Bölüm 3: Ball-Top, Teddy Bear-Oyuncak ayı, Kite-Uçurtma, Balloon-Balon, Blocks-Bloklar, Puzzle-Yapboz, Drum-Davul, Robot-Robot, Yo-yo-Yo-yo, Doll-Bebek.
 Bölüm 5: Apple-Elma, Banana-Muz, Bread-Ekmek, Milk-Süt, Egg-Yumurta, Cheese-Peynir, Cake-Pasta, Ice Cream-Dondurma, Orange-Portakal, Watermelon-Karpuz.
 Bölüm 1 (yeni video, kelime zamanlarını kendin çıkar): Hello, Hi, Goodbye, Please, Thank you, Yes, No, I, He, She, It.
-Zaten kullanılanlar (14-20 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana, Dog. Tekrar etme; sıradaki 7 kelimeyi seç. Her klip için doğrulama: 2 kare çıkarıp kelimenin doğru olduğuna bak.
+Zaten kullanılanlar (14-23 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana, Dog, Kite, Bread, Cow. Tekrar etme. Her klip için doğrulama: 2 kare çıkarıp kelimenin doğru olduğuna bak.
+
+### Stok (16 Ara 2026)
+- Üretildi, henüz hiçbir kanala zamanlanmadı; yeni klip üretmeden önce bunları kullan: shorts/k11_balloon, k12_milk, k13_elephant, k14_blocks.
+- Kite/Bread/Cow yalnız TikTok'ta zamanlandı (21-23 Ara); Instagram Reel ve YouTube'da henüz yok. Teddy Reel 18 Ara'da. Banana ve Dog Reel henüz zamanlanmadı (Banana 19 Ara 13:00 için uygun).
+- Kartlar (instagram/build_cards.py): hafta2-02 (mini sınav) 20 Ara'da; hafta2-01, 03, 04, 05, 06, 07 stokta.
 
 ## Haftalık görev (cumartesi sabahı)
 1. Buffer kuyruklarını (list_posts) ve geçen haftanın sonuçlarını kontrol et (get_aggregated_post_metrics varsa ilk 7 günün en iyi etiket/format bilgisini notla).
