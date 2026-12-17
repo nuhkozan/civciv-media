@@ -38,6 +38,8 @@ Zaten kullanılanlar (14-23 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana
 ## YouTube günlük limit kuralı (14 Ara 2026'da öğrenildi)
 YouTube kanalı yeni olduğu için günde birden fazla yükleme "The daily posting limit for this channel has been reached" hatasıyla başarısız oldu (13 Ara'da 4-5 video yüklenmişti). KURAL: YouTube'a günde EN FAZLA 1 yükleme zamanla (Short veya tam bölüm). Bölüm gününde o gün Short koyma. Haftalık görevde YouTube için kalan günlere tek tek dağıt; hata veren (status error) paylaşımı edit_post (mode customScheduled, dueAt, saveToDraft:false) ile başka güne taşı. Instagram ve TikTok'ta bu sorun yok.
 
+Gözlem (17 Ara): 16 Ara 19:06'da Bölüm 5 yayınlandı, 17 Ara 12:00 Short'u limit hatası verdi. Limit büyük olasılıkla takvim günü değil son 24 saate göre işliyor. Bölüm (19:00) yüklenen günün ERTESİ günü 12:00'ye Short koyma; iki YouTube yüklemesi arasında en az 24 saat bırak. Cat Short 24 Ara 12:00'ye taşındı.
+
 ## LİMİTLER VE ÜCRETSİZ KALMA KURALLARI (Nuh: "reddolmasın, ücret çıkmasın")
 Bu bölüm diğer tüm kurallardan önceliklidir.
 Buffer ücretsiz plan: 3 kanal, kanal başına en fazla 10 zamanlanmış paylaşım. ÜCRETLİ PLANA/EK KANALA ASLA GEÇME, yükseltme isteyen adımda dur. Güvenli hedef: kanal başına en fazla 8 bekleyen paylaşım (2 boşluk payı).
