@@ -52,3 +52,6 @@ Günlük tempo (aşma):
 - Aynı klip üç kanalda aynı gün kullanılabilir; aynı videoyu bir kanalda tekrar paylaşma.
 Görev sıklığı: haftada 2 kez (çarşamba ve cumartesi 10:43). Her seferinde kuyruğu 8'e kadar doldur, önde en az 4 günlük içerik kalsın.
 Her çalışmada önce status=error paylaşımları kontrol et ve başka güne taşı (edit_post, customScheduled, saveToDraft:false). Ücret/plan/izin isteyen yeni bir hata görürsen zorlama, dur ve Nuh'a bildir.
+
+## YouTube aralık düzeltmesi (19 Ara 2026)
+19 Ara 12:00 Banana Short, 18 Ara 12:00 yüklemesinden tam 24 saat sonra "daily posting limit" hatası verdi. KURAL: YouTube yüklemeleri arasında 24 saatten FAZLA bırak; her gün 30 dk kaydırarak zamanla (ör. 12:00, 12:30, 13:00...). Yeni sıra: Dog 20 Ara 12:00, Duck 21 Ara 12:30, Apple 22 Ara 13:00, Ball 23 Ara 13:30, Cat 24 Ara 14:00, Balloon 25 Ara 14:30, Milk 26 Ara 15:00, Banana 27 Ara 15:30. Bir sonraki YouTube slotu 27 Ara 15:30'dan sonra, 28 Ara 16:00'dan başlat.
