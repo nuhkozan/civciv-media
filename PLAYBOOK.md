@@ -24,10 +24,12 @@ Bölüm 5: Apple-Elma, Banana-Muz, Bread-Ekmek, Milk-Süt, Egg-Yumurta, Cheese-P
 Bölüm 1 (yeni video, kelime zamanlarını kendin çıkar): Hello, Hi, Goodbye, Please, Thank you, Yes, No, I, He, She, It.
 Zaten kullanılanlar (14-23 Aralık): Duck, Ball, Apple, Cat, Teddy Bear, Banana, Dog, Kite, Bread, Cow. Tekrar etme. Her klip için doğrulama: 2 kare çıkarıp kelimenin doğru olduğuna bak.
 
-### Stok (16 Ara 2026)
-- Üretildi, henüz hiçbir kanala zamanlanmadı; yeni klip üretmeden önce bunları kullan: shorts/k11_balloon, k12_milk, k13_elephant, k14_blocks.
-- Kite/Bread/Cow yalnız TikTok'ta zamanlandı (21-23 Ara); Instagram Reel ve YouTube'da henüz yok. Teddy Reel 18 Ara'da. Banana ve Dog Reel henüz zamanlanmadı (Banana 19 Ara 13:00 için uygun).
-- Kartlar (instagram/build_cards.py): hafta2-02 (mini sınav) 20 Ara'da; hafta2-01, 03, 04, 05, 06, 07 stokta.
+### Stok (19 Ara 2026 güncel)
+- Kullanılan kelimeler (üretildi): Duck, Ball, Apple, Cat, Teddy Bear, Banana, Dog, Kite, Bread, Cow, Balloon, Milk, Elephant, Blocks, Lion, Puzzle, Egg, Fish, Drum, Cheese, Bird. Sıradaki kullanılmamış: Bölüm 2 Frog, Bear; Bölüm 3 Robot, Yo-yo, Doll; Bölüm 5 Ice Cream, Orange, Watermelon; sonra Bölüm 1.
+- Kuyruk (19 Ara 10:43): YouTube 25 Ara Balloon, 26 Ara Milk dahil 8 bekleyen (son: 26 Ara 12:00). TikTok 26 Ara 18:00'e kadar (Balloon 24, Milk 25, Elephant 26) 8 bekleyen. Instagram 22 Ara 20:30'a kadar dolu (Banana Reel 19, Dog Reel 20, Elephant Reel 21; foto: 19 Kite, 20 mini sınav Milk, 21 ebeveyn ipucu, 22 evde oyun).
+- Henüz hiçbir kanalda zamanlanmamış klipler: k14_blocks, k15_lion, k16_puzzle, k17_egg, k18_fish, k19_drum, k20_cheese, k21_bird. Kite/Bread/Cow Instagram Reel ve YouTube'da henüz yok; Balloon/Milk Instagram Reel'de henüz yok; Elephant YouTube'da yok.
+- Kartlar: hafta2-05, 06, 07 ve hafta3-01..07 stokta (build_cards.py).
+- Gözlem (12-19 Ara): TikTok en çok izlenen (Apple 123, Duck 113 görüntülenme); Instagram Reel 23-72; YouTube Short'lar çok düşük; Instagram fotoğraf kartları ~0. Format olarak TikTok/Reel kelime klipleri öne alınmalı; kartlar yalnız Instagram 20:30 slotunda kalsın.
 
 ## Haftalık görev (cumartesi sabahı)
 1. Buffer kuyruklarını (list_posts) ve geçen haftanın sonuçlarını kontrol et (get_aggregated_post_metrics varsa ilk 7 günün en iyi etiket/format bilgisini notla).
