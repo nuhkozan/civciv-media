@@ -26,7 +26,8 @@ CLIPS=[("b2",4,"Duck = Ördek","k01_duck.mp4"),("b3",4,"Ball = Top","k02_ball.mp
 ("b2",27.5,"Cat = Kedi","k04_cat.mp4"),("b3",28,"Teddy Bear = Oyuncak ayı","k05_teddy.mp4"),("b5",28.5,"Banana = Muz","k06_banana.mp4"),("b2",52.5,"Dog = Köpek","k07_dog.mp4"),
 ("b3",53,"Kite = Uçurtma","k08_kite.mp4"),("b5",53.5,"Bread = Ekmek","k09_bread.mp4"),("b2",77.5,"Cow = İnek","k10_cow.mp4"),
 ("b3",78,"Balloon = Balon","k11_balloon.mp4"),("b5",78.5,"Milk = Süt","k12_milk.mp4"),("b2",103,"Elephant = Fil","k13_elephant.mp4"),("b3",103,"Blocks = Bloklar","k14_blocks.mp4"),
-("b2",129.5,"Lion = Aslan","k15_lion.mp4"),("b3",129.5,"Puzzle = Yapboz","k16_puzzle.mp4"),("b5",103.5,"Egg = Yumurta","k17_egg.mp4"),("b2",155,"Fish = Balık","k18_fish.mp4"),("b3",155,"Drum = Davul","k19_drum.mp4"),("b5",129.5,"Cheese = Peynir","k20_cheese.mp4"),("b2",180.5,"Bird = Kuş","k21_bird.mp4")]
+("b2",129.5,"Lion = Aslan","k15_lion.mp4"),("b3",129.5,"Puzzle = Yapboz","k16_puzzle.mp4"),("b5",103.5,"Egg = Yumurta","k17_egg.mp4"),("b2",155,"Fish = Balık","k18_fish.mp4"),("b3",155,"Drum = Davul","k19_drum.mp4"),("b5",129.5,"Cheese = Peynir","k20_cheese.mp4"),("b2",180.5,"Bird = Kuş","k21_bird.mp4"),
+("b2",205.5,"Frog = Kurbağa","k22_frog.mp4"),("b2",230.5,"Bear = Ayı","k23_bear.mp4"),("b3",180.5,"Robot = Robot","k24_robot.mp4"),("b3",205.5,"Yo-yo = Yo-yo","k25_yoyo.mp4"),("b3",230.5,"Doll = Bebek","k26_doll.mp4"),("b5",180.5,"Ice Cream = Dondurma","k27_icecream.mp4"),("b5",205.5,"Orange = Portakal","k28_orange.mp4")]
 if __name__=="__main__":
     here=os.path.dirname(os.path.abspath(__file__))
     for s,t,h,o in CLIPS:
