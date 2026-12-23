@@ -55,3 +55,10 @@ Her çalışmada önce status=error paylaşımları kontrol et ve başka güne t
 
 ## YouTube aralık düzeltmesi (19 Ara 2026)
 19 Ara 12:00 Banana Short, 18 Ara 12:00 yüklemesinden tam 24 saat sonra "daily posting limit" hatası verdi. KURAL: YouTube yüklemeleri arasında 24 saatten FAZLA bırak; her gün 30 dk kaydırarak zamanla (ör. 12:00, 12:30, 13:00...). Yeni sıra: Dog 20 Ara 12:00, Duck 21 Ara 12:30, Apple 22 Ara 13:00, Ball 23 Ara 13:30, Cat 24 Ara 14:00, Balloon 25 Ara 14:30, Milk 26 Ara 15:00, Banana 27 Ara 15:30. Bir sonraki YouTube slotu 27 Ara 15:30'dan sonra, 28 Ara 16:00'dan başlat.
+
+### Stok (23 Ara 2026 güncel)
+- Kullanılan/üretilen kelimeler: Duck, Ball, Apple, Cat, Teddy Bear, Banana, Dog, Kite, Bread, Cow, Balloon, Milk, Elephant, Blocks, Lion, Puzzle, Egg, Fish, Drum, Cheese, Bird + yeni üretilen Frog (k22), Bear (k23), Robot (k24), Yo-yo (k25), Doll (k26), Ice Cream (k27), Orange (k28). Sıradaki kullanılmamış kelimeler: Bölüm 5 Cake (155 sn) ve Watermelon (230.5 sn), sonra Bölüm 1.
+- 23 Ara'da zamanlandı: Instagram Reel 23-26 Ara 13:00 Blocks, Lion, Puzzle, Egg; Instagram foto 20:30 (23 hafta4-04 robot oyunu, 24 hafta4-03 ebeveyn ipucu, 25 hafta4-05 özellikler, 26 hafta4-06 tatlı kelimeler); TikTok 27-30 Ara 18:00 Fish, Drum, Cheese, Bird; YouTube 28 Ara 16:00 Fish, 29 Ara 16:30 Drum, 30 Ara 17:00 Cheese.
+- Henüz hiçbir kanalda zamanlanmamış klipler: k22_frog ... k28_orange (7 yeni), ayrıca Kite/Bread/Cow/Balloon/Milk/Elephant için eksik kanallar. Kartlar stokta: hafta2-05,06,07; hafta3-01..07; hafta4-01, 02, 07.
+- Kuyruk (23 Ara): Instagram 8 (30 Ara öncesi 26 Ara 20:30'a kadar), TikTok 8 (30 Ara 18:00'e kadar), YouTube 8 (30 Ara 17:00'e kadar; sıradaki YouTube slotu 31 Ara 17:30).
+- Geçen hafta (16-23 Ara) Buffer toplamı: 26 paylaşım, 1181 görüntülenme, 9 tepki, 0 yorum, etkileşim %0,97. Hata veren paylaşım yoktu. Instagram kuyruğu boşalmıştı (22 Ara 20:30 sonrası boş), bu çalışmada dolduruldu; Instagram'ı 24 saat önceden boş bırakma.
