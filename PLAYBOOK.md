@@ -71,3 +71,34 @@ Her çalışmada önce status=error paylaşımları kontrol et ve başka güne t
 - Kuyruk (26 Ara): Instagram 6 (30 Ara 13:00'e kadar; 31 Ara sonrası boş, bir sonraki çalışmada hemen doldur), TikTok 8 (2 Oca 18:00'e kadar), YouTube 8 (2 Oca 18:30'a kadar).
 - Geçen hafta (19-26 Ara) Buffer toplamı: 27 paylaşım, 1164 görüntülenme, 6 tepki, 0 yorum, etkileşim %0,53. Hata veren yok. Instagram kuyruğu yine neredeyse boştu (yalnız 26 Ara kalmıştı): kanal başına 10 sınırı yüzünden Instagram'ı 2 çalışma arasında kuru bırakma, çarşamba çalışmasında IG öncelikli doldur.
 - Not: Buffer list_posts'ta Banana YouTube (27 Ara 15:30) üzerinde eski "daily posting limit" hata metni duruyor ama status scheduled; yayın sonucunu kontrol et.
+
+## SERÇE İLE YARI YARIYA KUYRUK (26 Ara 2026, Nuh'un talimatı)
+Bu bölüm yukarıdaki günlük program, etiket ve "kanal başına 8" kurallarıyla çelişirse BU BÖLÜM geçerlidir. Para/plan kuralları aynen sürer (ücretli plana geçme).
+Civciv kanalları artık Nuh'un ikinci uygulaması Serçe: Çok Basit İngilizce (com.cokbasitingilizce.app, yetişkin başlangıç düzeyi, ilk 5 ders ücretsiz) ile ORTAK. Kuyruğu yarı yarıya paylaş.
+
+### Nöbetleşe gün düzeni
+- Her kanalda günde 1 video, bir gün Serçe bir gün Civciv. YouTube ve TikTok'ta 10, Instagram'da 10 yer; uzun vadede her uygulamaya 5 yer (bu ilk turda YouTube 6 Serçe / 4 Civciv, 5 ders videosu yüzünden).
+- Instagram Reel 13:00, TikTok 18:00: çift/tek gün sırasını mevcut kuyruktan devam ettir (IG: 5 Ocak Civciv; TikTok: 6 Ocak Serçe).
+- YouTube: günde en fazla 1, iki yükleme arası 24 saatten fazla (her gün +30 dk). Saat 21:00'i geçerse bir gün atlayıp 12:00'den başla. Sıradaki: 6 Ocak 20:30 (Civciv).
+- Instagram fotoğraf kartları kuyrukta yer açmak için şimdilik DURDU (27 Ara Cake kartı hariç).
+- Serçe'nin yerini Civciv içeriğiyle doldurma; Serçe'nin paylaşımlarını silme/taşıma.
+
+### Etiket kuralı (iki uygulama)
+- Instagram ve TikTok: en fazla 5 etiket kabul ediliyor, 5'ini de kullan; 2'si konu, kalanı genel (#keşfet #gündem + IG'de #reels, TikTok'ta #fyp).
+- YouTube: 11-14 etiket (15 ve üstünde YouTube hepsini yok sayar); #keşfet #gündem, Short'larda #shorts dahil.
+- Civciv YouTube örneği: #çocukingilizce #ingilizceöğren #okulöncesi #ingilizcekelimeler #evdeingilizce #çocukvideoları #civcivingilizce #eğitim #keşfet #gündem #shorts
+
+### Serçe kuralları
+Sakin, yetişkine hitap; "X haftada akıcı", garanti, MEB/CEFR onayı, rakip adı, çocuksu dil yok; "yanlış" ve "sınav" kelimelerinden kaçın. YouTube madeForKids FALSE, isAiGenerated true, categoryId 27, notifySubscribers false.
+
+### Serçe klip stoku (Buffer asset id; dikey ~20 sn, yeniden yüklemeye gerek yok)
+Zamanlandı (IG + TikTok): k1 Günaydın 6b300c7a065091f2aa00c539 | c3 Nerelisin 6b300c9f060acb19829b383b | k5 Anne 6b300c8f8612112007fd794e | c5 Ailem 6b300cac7a06cb8c3981f3a7
+Sırada (IG, TikTok ve YouTube Short): k2 Sen 6b300c7fc070b81a60d48ded | k3 Türkiye 6b300c857a06cb8c3981f372 | k4 İki 6b300c8a065091f2aa00c552 | c1 Adın ne? 6b300c93c070b81a60d48e0c | c2 Sen mutlusun 6b300c9a8612112007fd795a | c4 Kaç yaş 6b300ca67a06cb8c3981f3a0
+Kelime klibi metni: "“X” İngilizce nasıl denir? Dinle, sen de söyle. Serçe: Çok Basit İngilizce'de ilk 5 ders ücretsiz."
+YouTube'da 5 ders videosu zamanlandı: 28, 30 Ara, 1, 3, 5 Ocak. Klipler YouTube Short olarak 6 Ocak'tan sonra başlar (7 Ocak sırası).
+
+### Yer açmak için TASLAĞA alınanlar (silinmedi; boş Civciv yeri oldukça yeniden zamanla)
+YouTube: 6b2b7ce6f7116d976071bcd1 Cheese, 6b1f08da409ff9579892a4f8 Banana, 6b2b7ce6f7116d976071bcce Fish
+TikTok: 6b2f71d573b72b98a4041e41 Orange, 6b2b7ce4837d64d0dbf4ea30 Fish
+Instagram foto: 6b2f71d49150bd720a95aed8 Hello mini sınavı
+Serçe (Nuh'a bildirildi): 6b2fed959150bd720ac322ee yatay tanıtım videosu (YouTube)
