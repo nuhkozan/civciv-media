@@ -62,3 +62,12 @@ Her çalışmada önce status=error paylaşımları kontrol et ve başka güne t
 - Henüz hiçbir kanalda zamanlanmamış klipler: k22_frog ... k28_orange (7 yeni), ayrıca Kite/Bread/Cow/Balloon/Milk/Elephant için eksik kanallar. Kartlar stokta: hafta2-05,06,07; hafta3-01..07; hafta4-01, 02, 07.
 - Kuyruk (23 Ara): Instagram 8 (30 Ara öncesi 26 Ara 20:30'a kadar), TikTok 8 (30 Ara 18:00'e kadar), YouTube 8 (30 Ara 17:00'e kadar; sıradaki YouTube slotu 31 Ara 17:30).
 - Geçen hafta (16-23 Ara) Buffer toplamı: 26 paylaşım, 1181 görüntülenme, 9 tepki, 0 yorum, etkileşim %0,97. Hata veren paylaşım yoktu. Instagram kuyruğu boşalmıştı (22 Ara 20:30 sonrası boş), bu çalışmada dolduruldu; Instagram'ı 24 saat önceden boş bırakma.
+
+### Stok (26 Ara 2026 güncel)
+- Yeni üretilen klipler: k29 Cake, k30 Watermelon, k31 Hello, k32 Hi, k33 Goodbye, k34 Please, k35 Thank you (Bölüm 1 başlangıçları: Hello≈9, Hi≈46, Goodbye≈76, Please≈101, Thank you≈127 sn; Thank you'yu 127'den başlat, öncesi Please'in kuyruğu). Kartlar: hafta5-01..07 (Cake, Hello sınavı, günlük 5 dk, selamlaşma oyunu, özellikler, meyveler, Please/Thank you).
+- Kullanılan kelimeler (üretildi): önceki liste + Cake, Watermelon, Hello, Hi, Goodbye, Please, Thank you. Sıradaki kullanılmamış: Bölüm 1 Yes (150), No (175), I (205), You (230), He (255), She (275); Bölüm 4 dosyası hâlâ yok.
+- 26 Ara'da zamanlandı: Instagram Reel 27-30 Ara 13:00 Frog, Bear, Robot, Yo-yo; Instagram foto 27 Ara hafta5-01 (Cake), 28 Ara hafta5-02 (Hello sınavı); TikTok 31 Ara-2 Oca 18:00 Doll, Ice Cream, Orange; YouTube 31 Ara 17:30 Frog, 1 Oca 18:00 Bear, 2 Oca 18:30 Robot (sıradaki YouTube slotu 3 Oca 19:00).
+- Zamanlanmamış stok: Cake, Watermelon, Hello, Hi, Goodbye, Please, Thank you klipleri; Blocks/Lion/Puzzle/Egg/Fish/Drum/Cheese/Bird vb. için eksik kanallar; kartlar hafta5-03..07 ve eski stok.
+- Kuyruk (26 Ara): Instagram 6 (30 Ara 13:00'e kadar; 31 Ara sonrası boş, bir sonraki çalışmada hemen doldur), TikTok 8 (2 Oca 18:00'e kadar), YouTube 8 (2 Oca 18:30'a kadar).
+- Geçen hafta (19-26 Ara) Buffer toplamı: 27 paylaşım, 1164 görüntülenme, 6 tepki, 0 yorum, etkileşim %0,53. Hata veren yok. Instagram kuyruğu yine neredeyse boştu (yalnız 26 Ara kalmıştı): kanal başına 10 sınırı yüzünden Instagram'ı 2 çalışma arasında kuru bırakma, çarşamba çalışmasında IG öncelikli doldur.
+- Not: Buffer list_posts'ta Banana YouTube (27 Ara 15:30) üzerinde eski "daily posting limit" hata metni duruyor ama status scheduled; yayın sonucunu kontrol et.
