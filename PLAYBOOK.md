@@ -102,3 +102,9 @@ YouTube: 6b2b7ce6f7116d976071bcd1 Cheese, 6b1f08da409ff9579892a4f8 Banana, 6b2b7
 TikTok: 6b2f71d573b72b98a4041e41 Orange, 6b2b7ce4837d64d0dbf4ea30 Fish
 Instagram foto: 6b2f71d49150bd720a95aed8 Hello mini sınavı
 Serçe (Nuh'a bildirildi): 6b2fed959150bd720ac322ee yatay tanıtım videosu (YouTube)
+
+## ETİKET KURALLARI (Nuh isteği, 26 Aralık 2026; platform sınırları araştırıldı)
+- Instagram: EN FAZLA 5 etiket (Aralık 2025'ten beri Instagram'ın sert sınırı, Reel ve foto için geçerli). Fazlası dağıtımı bozabilir. 5'i şöyle seç: 2 konu (#çocukingilizce #ingilizceöğren), 2 genel keşfet (#reels #keşfet veya #gündem), 1 marka (#civcivingilizce).
+- TikTok: 10-12 etiket kullan: #çocukingilizce #ingilizceöğren #okulöncesi #ebeveyn #çocukgelişimi #anneler #keşfet #keşfetteyiz #fyp #viral #gündem #civcivingilizce.
+- YouTube Shorts: en fazla 15 etiket (15'in üstünde YouTube hepsini yok sayabilir, 60'ta kesin). Sıra: #shorts #youtubeshorts #çocukingilizce #ingilizceöğren #okulöncesi #ingilizcekelimeler #evdeingilizce #çocukvideoları #çocukgelişimi #eğitim #keşfet #öneçıkar #viral #gündem #civcivingilizce. Tam bölüm videolarında 8-12 etiket.
+- Videoyla alakasız "gündem" etiketi (haber olayı, kişi, felaket vb.) kullanma: YouTube yanıltıcı etiketi kaldırma sebebi sayıyor. Sadece genel keşfet etiketleri (#keşfet #gündem #fyp #viral #öneçıkar).
